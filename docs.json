@@ -1,0 +1,11 @@
+{
+ "$schema": "https://docs.page/schema.json",
+ "name": "Guías de datos de vivienda: United States (400 estudios de Aptología)",
+ "description": "400 estudios abiertos de vivienda en United States (Aptología, CC BY 4.0)",
+ "social": {
+  "github": "elbroker/aptologia-guias-united-states-b2a21"
+ },
+ "seo": {
+  "noindex": false
+ }
+}
