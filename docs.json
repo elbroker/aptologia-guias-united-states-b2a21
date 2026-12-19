@@ -1,7 +1,7 @@
 {
  "$schema": "https://docs.page/schema.json",
- "name": "Guías de datos de vivienda: United States (400 estudios de Aptología)",
- "description": "400 estudios abiertos de vivienda en United States (Aptología, CC BY 4.0)",
+ "name": "US Open Data Guides: United States (423 pages — Aptologia)",
+ "description": "423 open US housing, income & demographic data pages (Aptologia, CC BY 4.0)",
  "social": {
   "github": "elbroker/aptologia-guias-united-states-b2a21"
  },
